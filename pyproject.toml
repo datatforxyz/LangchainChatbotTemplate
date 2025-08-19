@@ -1,0 +1,35 @@
+[tool.poetry]
+name = "LangchainChatbotTemplate"
+version = "0.1.0"
+description = "A template for a Langchain chatbot"
+authors = ["Ben Ullrich <dataforxyz@gmail.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.18,<3.13"
+langchain = "^0.3.1"
+langchain-community = "^0.3.1"
+langchain-core = "^0.3.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+black = "^23.0.0"
+flake8 = "^6.0.0"
+mypy = "^1.5.0"
+pyinstaller = "^6.0.0"
+bumpversion = "^1.0.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
